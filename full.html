@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css">
+    
+    <title>Royal Enfield India | Roodster,Crusier, Adventure </title>
+    <style>
+        body{
+        margin: 0;
+        padding: 0;
+        background-color: black;
+    
+
+}
+
+nav{
+    background-color: black;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            font-size: 20px;
+
+
+    
+
+}
+ul li{ 
+    list-style-type: none;
+    display: inline-block;
+    margin: 0 10px;
+    position: relative;
+
+}
+nav a{
+    text-decoration: none;
+    padding: 20px 15px;
+    color: white;
+}
+.logo{
+    font-size: 30px;
+    font-weight: bolder;
+    color: white;
+    border-color: black;
+}
+ul li a:hover{
+    color: red;
+}
+.logo a:hover{
+    color: red;
+}
+.main{
+    background-image: url(re2.webp);
+
+
+    background-size: cover;
+    background-position: center;
+    
+    height: 100vh;
+    
+    
+}
+h2{
+    align-items: center;
+    justify-content: center;
+}
+.ne{
+    border: solid;
+    border-color: rgb(21, 20, 20); 
+    border-width: 2px;
+    padding: 30px; 
+    text-align: center;
+    margin-top: 50px;
+    background-color: rgb(29, 27, 27);
+    color: white;
+
+}
+.im {
+   text-align: center;
+   justify-content: space-between;
+   
+}
+.im2 img{
+    opacity: 0.3;
+}
+.im2 img:hover{
+    opacity: 1.0;
+    cursor: pointer;
+}
+.mo{
+    border: solid;
+    border-color: black;
+    color: azure;
+    text-align: center;
+    display: inline-block;
+    padding: 20px;
+    padding: 0,10,10,0px;
+}
+.i1{
+    background-image: url(re8.avif);
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+}
+.li1{
+    background-image: url(re9.jpg);
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+    
+}
+.li2{
+    align-items: center;
+}
+.im5{
+    background-image: url(re11.avif);
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+}
+.im7{
+    background-image: url(re12.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+.im8{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+}
+.im10{
+    background-color: white;
+}
+.container{
+    display: flex;
+    color: black;
+}
+
+footer{
+    background-color: white;
+}
+.container1{
+    flex: 1;
+}
+
+
+.container1 h3:hover{
+    color: rgb(246, 9, 9);
+    cursor: pointer;
+}
+.container2{
+    flex: 1;
+}
+.container2 h3:hover{
+    color: red;
+}
+.container3{
+    flex: 1; 
+}
+.container3 h3:hover{
+    color: red;
+}
+
+ 
+.container4{
+    flex: 1;
+}
+.container4 h3:hover{
+    color: red;
+}
+.container5{
+    flex: 1;
+}
+.container5 h3:hover{
+    color: red;
+}
+.container6{
+    flex: 1;
+}
+.container6 h3:hover{
+    color: red;
+}
+.container7{
+    flex: 1;
+}
+.container7 h3:hover{
+    color: red;
+}
+.container8{
+    display: flex;
+    justify-content: space-between;
+}
+.container9:hover{
+    color: rgb(241, 16, 16);
+    cursor: pointer;
+}
+.i12{
+    background-image: url(r10.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+.image1{
+            background-image: url(re1.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position-x: -90;
+        }
+        .image2{
+            background-image: url(re11.avif);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin-top: 50px;
+            background-position-x: -150px;
+        }
+        .image3{
+            background-image: url(re14.avif);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin-top: 50px;
+        }
+        
+        
+        .image4{
+            background-image: url(re18.jpg);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin-top: 50px;
+            margin-bottom: 30px
+            
+        
+            
+        }
+        .image5{ 
+            background-image: url(r10.jpg);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin-top: 10px;
+            background-color: rgb(103, 103, 158);
+        }
+        .gallery{
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+        .image{
+            flex: 1;
+            width: 90px;
+            height:
+             200px;
+            border-radius: 10px;
+            padding: 8px;
+            transition: all ease-in-out 0.4s;
+
+        }
+        .image:not(:hover){
+            filter: grayscale();
+            
+        }
+        .image:hover{
+            flex: 4;
+            filter: contrast(120%);
+            transform: scale(1);
+            height: 300px;
+           
+            
+        }
+        h1{
+            color: white;
+        }
+        .op{
+            background-color: rgb(6, 0, 0);
+            padding: 10px;
+        }
+
+
+        
+       
+        
+        
+
+    </style>
+</head>
+<body> 
+    <header>
+    <nav>
+
+        
+        <div class="r"><img src="re1.png" height="100"></div>
+        <div class="logo">
+            <a href="">Motorcycles</a>
+        </div>
+        <ul>
+            <li><a href="">shop</a></li>
+            <li><a href="">Services</a>
+               
+            </li>
+            <li><a href="">Rides</a></li>
+            <li><a href="">Our World</a></li>
+            <li><a href="">Support</a></li>
+            <li><a href="">Loycate Us</a></li>
+        </ul>
+        <ul>
+           <li><a href="">Language</a></li> 
+        </ul>
+    </nav>
+</header>
+
+    <div class="main">
+        <video autoplay loop muted src="re3.mp4"></video>
+   </div>
+    <h2 class="ne">News and Media</h2>
+    <div class="im">
+        <div class="im2">
+        <a href="https://www.royalenfield.com/in/en/our-world/media/news/product-reviews/2025-royal-enfield-hunter-350-review-so-much-better-autocar-india/"><img src="re4.avif" height="220"></a>
+        <a href="https://www.royalenfield.com/in/en/our-world/media/news/product-reviews/royal-enfield-guerrilla-450-review-new-re-roadster-ridden/"><img src="re6.jpg" height="220"></a>
+        <a href="https://www.royalenfield.com/in/en/our-world/media/news/product-reviews/royal-enfield-classic-650-review-the-best-650-twin/"><img src="re5.avif" height="220"></a>
+        <a href="https://www.royalenfield.com/in/en/our-world/media/news/product-reviews/royal-enfield-bear-650-review-modern-classic-scrambler-or-city-slicker/">  <img src="re7.jpg" height="220"></a>
+    </div
+    div>
+    </div>
+    
+    <div class="na1">
+    <nav class="lis">
+        <h2 class="mo">Motorcycles</h2>
+        <ul class="dh">
+            <li><a href="">Classic 350 </a></li>
+           
+            <li><a href="">Gurella 350 </a></li>
+            
+
+            
+            <li><a href="">New Himalayan </a></li>
+            
+            <li><a href="">Bullet 350 </a></li>
+            <li><a href="">Interceptor</a></li>
+            <li><a href="">Continental GT 650</a></li>
+            
+        
+           
+           
+           
+        </ul> 
+    </nav>
+    </div>
+   
+    <div class="i1">
+
+    </div>
+    <div class="na2">
+        <nav class="lis">
+            <h2 class="mo">Rides</h2>
+            <ul class="dh">
+                <li><a href="">Motoverse 2024</a></li>
+                <li><a href="">Uncover North East 2024</a></li>
+                <li><a href="">Women Rider Training Programme</a></li>
+                <li><a href="">GT cup</a></li>
+                <li><a href="">Rentals</a></li>
+                <li><a href="">Tours</a></li>
+               
+
+            </ul>
+        </nav>
+    </div>
+    <div class="i12">
+
+    </div>
+    <nav class="im3">
+        <h2 class="mo">Apparel</h2>
+        <ul>
+            <li><a href="">Shotgun 650</a></li>
+            <li><a href="">Royal Enfield X Alpinestar</a></li>
+            <li><a href="">Royal Enfield X TCX</a></li>
+            <li><a href="">MIY Riding jacket</a></li>
+        </ul>
+    </nav>
+    <div class="li1">
+        <div class="li2">
+        <img src="re10.png" alt="">
+    </div>
+    </div>
+    <nav class="im4">
+        <h2 class="mo">Accessories</h2>
+        <ul>
+            <li><a href="">Genuine Motorcycle Accessories</a></li>
+            <li><a href="">Make it Yours</a></li>
+            <li><a href="">All over India Shipping</a></li>
+            <li><a href="">Affordable at cost</a></li>
+            <li><a href="">Ridders Pleasure</a></li>
+        </ul>0
+    </nav>
+    <div class="im5">
+
+    </div>
+    <nav class="im6">
+        <h2 class="mo">Locate Us</h2>
+        <ul>
+            <li><a href="">Stores</a></li>
+            <li><a href="">Service</a></li>
+            <li><a href="">Genuine Parts Distributors</a></li>
+            <li><a href="">Goa Garage Cafe</a></li>
+        </ul>
+    </nav>
+    <div class="im7">
+
+    </div>
+    <div class="im8">
+        <nav class="im9">
+            <ul>
+                <li><a href="https://www.royalenfield.com/in/en/forms/book-a-test-ride/">&#127744 Book a Test Ride</a></li>
+                <li><a href="https://www.royalenfield.com/in/en/locate-us/dealers/">⚓ Find a Store</a></li>
+                <li><a href="https://www.royalenfield.com/in/en/app-login/?callbackUrl=https://www.royalenfield.com/in/en/service/get-motorcycle&app_id=1">🛠️Book a Service</a></li>
+            </ul>
+            
+        </nav>
+    </div>
+    <footer>
+    <div class="container">
+        <div class="container1">
+            <h2>Motorcycle</h2>
+            <h3>Classic 350</h3> 
+            <h3>Gurella 450</h3>
+            <h3>Shotgun 650</h3>
+            <h3>New Himalayan</h3>
+            <h3>Bullet 350</h3>
+            
+            <h3>Super Meteor 650</h3>
+            <h3>Hunter 350</h3>
+            <h3>Scram 411</h3>
+            <h3>Meteor 350</h3>
+            <h3>Interceptor 650</h3>
+            <h3>Continental GT</h3>
+        </div>
+        <div class="container2">
+            <h2 class="cat">Rides & Events</h2>
+            <h3>Rides</h3>
+            <h3>Rentals</h3>
+            <h3>Tours</h3>
+        </div>
+        <div class="container3">
+            <h2 class="cat">Support</h2>
+            <h3>Service centers</h3>
+            <h3>Stores</h3>
+            <h3>Owenr's Mannual</h3>
+            <h3>Contact Us</h3>
+            <h3>Book a Test Ride</h3>
+            <h3>Make it Yours</h3>
+            <h3>Become a Dealer</h3>
+            <h3>Become a Genuine Part Distributor</h3>
+        </div>
+        <div class="container4">
+            <h2 class="cat">About us</h2>
+            <h3>Since 1901</h3>
+            <h3>About Eicher Motors</h3>
+        </div>
+        <div class="container5">
+            <h2 class="cat">News & Media</h2>
+            <h3>News</h3>
+            <h3>Press Releases</h3>
+            <h3>Media Kit</h3>
+            <h3>Events</h3>
+            
+        </div>
+        <div class="container6">
+            <h2 class="cat">Careers</h2>
+            <h3>Life at Royal Enfiels</h3>
+            <h3>Careers at Dealership</h3>
+        </div>
+        <div class="container7">
+            <h2 class="cat">Our World</h2>
+            <h3>Royal Enfield TV</h3>
+            <h3>Royal Enfield App</h3>
+            <h3>Royal Enfield Tripper</h3>
+            <h3>Royal Enfield Wingman</h3>
+            <h3>Royal Enfield Tripper Dash</h3>
+            <h3>Reown</h3>
+            <h3>Goa Garage Cafe</h3>
+            <h3>Custom World</h3>
+            <h3>News and Media</h3>
+            <h3>Since 1901</h3>
+            <h3>Wallpapers</h3>
+            <h3>Made in Madras</h3>
+            <h3>Real Steel</h3>
+        </div>
+    </div>
+    <div class="op">
+    <div class="gallery">
+            
+        <div class="image image1"></div>
+        <div class="image image2"></div>
+        <div class="image image3"></div>
+        <div class="image image4"></div>
+        <div class="image image5"></div>
+    </div>
+</div>
+
+    <hr>
+    <div class="container8">
+        <h3 class="container10">&copy 2024.Royal Enfield.| *T&C apply.Imagess shown here may differ from the actual product.</h3>
+        <h3 class="container9">Private Import policy | Privacy | Terms & Conditions | Cookies | Sitemap</h3>
+    </div>
+</footer>
+
+   
+
+    
+</body>
+</html>
+
